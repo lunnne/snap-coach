@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# build outputs
+.next/
+out/
+dist/
+build/
+
+# Python
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# local environment
+.env
+.env.*
+!.env.example
+
+# logs and OS files
+*.log
+.eslintcache
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
